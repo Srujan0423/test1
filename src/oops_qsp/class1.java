@@ -1,4 +1,4 @@
-package oops2;
+package oops_qsp;
 
 public class class1 {
     public static void main(String[] args) {
